@@ -8,7 +8,7 @@
     <a href="https://ryuhq.com"><img src="https://shieldcn.dev/badge/website-ryuhq.com-black.png?logo=googlechrome" alt="Website" /></a>
     <a href="https://docs.ryuhq.com"><img src="https://shieldcn.dev/badge/docs-docs.ryuhq.com-73DC8C.png?logo=readthedocs&logoColor=white" alt="Docs" /></a>
     <a href="https://ryuhq.com/discord"><img src="https://shieldcn.dev/badge/Discord-join-4B78E6.png?logo=discord&logoColor=white" alt="Discord" /></a>
-    <a href="https://x.com/ryuhq"><img src="https://shieldcn.dev/badge/X-@ryuhq-FA9BFA.png?logo=x&logoColor=white" alt="X" /></a>
+    <a href="https://x.com/ryuagents"><img src="https://shieldcn.dev/badge/X-@ryuagents-FA9BFA.png?logo=x&logoColor=white" alt="X" /></a>
     <a href="mailto:contact@ryuhq.com"><img src="https://shieldcn.dev/badge/email-contact@ryuhq.com-blue.png?logo=gmail" alt="Email" /></a>
     <img src="https://shieldcn.dev/badge/made%20in-Singapore-red.png" alt="Made in Singapore" />
   </p>
