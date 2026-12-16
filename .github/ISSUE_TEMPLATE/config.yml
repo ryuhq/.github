@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Docs
+    url: https://docs.ryuhq.com
+    about: Guides and the API reference.
+  - name: Questions and help
+    url: https://ryuhq.com/discord
+    about: Ask on the Ryu Discord.
+  - name: Report a security problem
+    url: https://ryuhq.com/contact
+    about: Report it privately, not in a public issue.
